@@ -30,6 +30,7 @@ Project management and operations professional with a Master of Arts in Manageme
 ## Professional Credentials and Education
 
 - Master of Arts in Management — University of Redlands
+- Project Management Institute (PMI) — Professional Member
 - Google Project Management Professional Certificate
 - Salesforce Administrator Certification — California State University San Marcos
 - CompTIA A+ Certification
