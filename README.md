@@ -27,12 +27,15 @@ Project management and operations professional with a Master of Arts in Manageme
 - Quality assurance
 - Process improvement
 
-## Professional Credentials
+## Professional Credentials and Education
 
-- Master of Arts in Management
+- Master of Arts in Management — University of Redlands
 - Google Project Management Professional Certificate
-- CompTIA A+
-- Data Center Technician Training
+- Salesforce Administrator Certification — California State University San Marcos
+- CompTIA A+ Certification
+- Google IT Support Professional Certificate
+- Data Center Technician Training — Per Scholas
+- OSHA Certification
 - Bilingual: English and Spanish
 
 ## Connect With Me
